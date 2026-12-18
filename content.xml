@@ -60,7 +60,7 @@
   </odeProperty>
   <odeProperty>
     <key>pp_modified</key>
-    <value>1797553324466</value>
+    <value>1797555770586</value>
   </odeProperty>
   <odeProperty>
     <key>pp_addExeLink</key>
@@ -344,8 +344,8 @@
           <odeBlockId>20261217164500F1Z1JY</odeBlockId>
           <odeIdeviceId>20261217164500VUUL0T</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
-          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent"><div class="exe-text-activity"><div><ol class="tp-indice"><li><a href="exe-node:20261217164500LCUCEX">Introducción y objetivos</a></li><li><a href="exe-node:202612171645005Y68R6">Escena 1 · Rebaño</a></li><li><a href="exe-node:20261217164500PHZ2AQ">Escena 2 · Peces y coral</a></li><li><a href="exe-node:20261217164500PMLWG9">Escena 3 · Peces payaso</a></li><li><a href="exe-node:20261217164500PCG2P8">Escena 4 · Globos aerostáticos</a></li><li><a href="exe-node:202612171645008FTZA5">Escena 5 · Jirafas</a></li><li><a href="exe-node:20261217164500F9VY6D">Escena 6 · Grulla</a></li><li><a href="exe-node:202612171645001Z51C4">Fotomontaje · Ciudad del Cabo</a></li><li><a href="exe-node:20261217164500MZX7Q9">Retoque 1 · Retrato de práctica</a></li><li><a href="exe-node:20261217164500Q4X5N9">Retoque 2 · Retratos propios</a></li><li><a href="exe-node:20261217190000IACMCP">Integración de inteligencia artificial mediante Claude Code, MCP y PhotoCraft</a></li><li><a href="exe-node:20261217164500DL4REG">Conclusiones</a></li><li><a href="exe-node:2026121716450092MEBA">Matriz de evaluación</a></li></ol><p class="clearfix"></p></div></div></div></div>]]></htmlView>
-          <jsonProperties><![CDATA[{"ideviceId":"20261217164500VUUL0T","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol class=\"tp-indice\"><li><a href=\"exe-node:20261217164500LCUCEX\">Introducción y objetivos</a></li><li><a href=\"exe-node:202612171645005Y68R6\">Escena 1 · Rebaño</a></li><li><a href=\"exe-node:20261217164500PHZ2AQ\">Escena 2 · Peces y coral</a></li><li><a href=\"exe-node:20261217164500PMLWG9\">Escena 3 · Peces payaso</a></li><li><a href=\"exe-node:20261217164500PCG2P8\">Escena 4 · Globos aerostáticos</a></li><li><a href=\"exe-node:202612171645008FTZA5\">Escena 5 · Jirafas</a></li><li><a href=\"exe-node:20261217164500F9VY6D\">Escena 6 · Grulla</a></li><li><a href=\"exe-node:202612171645001Z51C4\">Fotomontaje · Ciudad del Cabo</a></li><li><a href=\"exe-node:20261217164500MZX7Q9\">Retoque 1 · Retrato de práctica</a></li><li><a href=\"exe-node:20261217164500Q4X5N9\">Retoque 2 · Retratos propios</a></li><li><a href=\"exe-node:20261217190000IACMCP\">Integración de inteligencia artificial mediante Claude Code, MCP y PhotoCraft</a></li><li><a href=\"exe-node:20261217164500DL4REG\">Conclusiones</a></li><li><a href=\"exe-node:2026121716450092MEBA\">Matriz de evaluación</a></li></ol>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent"><div class="exe-text-activity"><div><ol class="tp-indice"><li><a href="exe-node:20261217164500LCUCEX">Introducción y objetivos</a></li><li><a href="exe-node:202612171645005Y68R6">Escena 1 · Rebaño</a></li><li><a href="exe-node:20261217164500PHZ2AQ">Escena 2 · Peces y coral</a></li><li><a href="exe-node:20261217164500PMLWG9">Escena 3 · Peces payaso</a></li><li><a href="exe-node:20261217164500PCG2P8">Escena 4 · Globos aerostáticos</a></li><li><a href="exe-node:202612171645008FTZA5">Escena 5 · Jirafas</a></li><li><a href="exe-node:20261217164500F9VY6D">Escena 6 · Grulla</a></li><li><a href="exe-node:202612171645001Z51C4">Fotomontaje · Ciudad del Cabo</a></li><li><a href="exe-node:20261217164500MZX7Q9">Retoque 1 · Retrato de práctica</a></li><li><a href="exe-node:20261217164500Q4X5N9">Retoque 2 · Retratos propios</a></li><li><a href="exe-node:20261217164500DL4REG">Conclusiones</a></li><li><a href="exe-node:2026121716450092MEBA">Matriz de evaluación</a></li></ol><p class="clearfix"></p></div></div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217164500VUUL0T","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol class=\"tp-indice\"><li><a href=\"exe-node:20261217164500LCUCEX\">Introducción y objetivos</a></li><li><a href=\"exe-node:202612171645005Y68R6\">Escena 1 · Rebaño</a></li><li><a href=\"exe-node:20261217164500PHZ2AQ\">Escena 2 · Peces y coral</a></li><li><a href=\"exe-node:20261217164500PMLWG9\">Escena 3 · Peces payaso</a></li><li><a href=\"exe-node:20261217164500PCG2P8\">Escena 4 · Globos aerostáticos</a></li><li><a href=\"exe-node:202612171645008FTZA5\">Escena 5 · Jirafas</a></li><li><a href=\"exe-node:20261217164500F9VY6D\">Escena 6 · Grulla</a></li><li><a href=\"exe-node:202612171645001Z51C4\">Fotomontaje · Ciudad del Cabo</a></li><li><a href=\"exe-node:20261217164500MZX7Q9\">Retoque 1 · Retrato de práctica</a></li><li><a href=\"exe-node:20261217164500Q4X5N9\">Retoque 2 · Retratos propios</a></li><li><a href=\"exe-node:20261217164500DL4REG\">Conclusiones</a></li><li><a href=\"exe-node:2026121716450092MEBA\">Matriz de evaluación</a></li></ol>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
           <odeComponentsOrder>1</odeComponentsOrder>
           <odeComponentsProperties>
             <odeComponentsProperty>
@@ -444,8 +444,8 @@
           <odeBlockId>20261217164500C7D9KP</odeBlockId>
           <odeIdeviceId>20261217164500B1H7SN</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
-          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent"><div class="exe-text-activity"><div><p>Este recurso documenta el taller de Photoshop realizado en pareja. Cada página reúne la consigna, la imagen inicial, la herramienta principal, los pasos numerados, las capturas comentadas, el resultado y la comparación antes/después.</p><p>Las ediciones se realizaron en PhotoCraft 0.24.6 (alternativa a Photoshop aceptada por el docente) y las ejecutó Claude mediante MCP, con autorización del docente para el uso de IA. Todas las capturas son reales y corresponden a operaciones registradas; el detalle está en la página «Integración de inteligencia artificial mediante Claude Code, MCP y PhotoCraft».</p><p class="clearfix"></p></div></div></div></div>]]></htmlView>
-          <jsonProperties><![CDATA[{"ideviceId":"20261217164500B1H7SN","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Este recurso documenta el taller de Photoshop realizado en pareja. Cada página reúne la consigna, la imagen inicial, la herramienta principal, los pasos numerados, las capturas comentadas, el resultado y la comparación antes/después.</p><p>Las ediciones se realizaron en PhotoCraft 0.24.6 (alternativa a Photoshop aceptada por el docente) y las ejecutó Claude mediante MCP, con autorización del docente para el uso de IA. Todas las capturas son reales y corresponden a operaciones registradas; el detalle está en la página «Integración de inteligencia artificial mediante Claude Code, MCP y PhotoCraft».</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent"><div class="exe-text-activity"><div><p>Este recurso documenta el taller de Photoshop realizado en pareja. Cada página reúne la consigna, la imagen inicial, la herramienta principal, los pasos numerados, las capturas comentadas, el resultado y la comparación antes/después.</p><p>Las ediciones se realizaron en PhotoCraft 0.24.6 (alternativa a Photoshop aceptada por el docente) y las ejecutó Claude mediante MCP, con autorización del docente para el uso de IA. Todas las capturas son reales y corresponden a operaciones registradas; cada captura indica en su pie la operación realizada.</p><p class="clearfix"></p></div></div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217164500B1H7SN","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Este recurso documenta el taller de Photoshop realizado en pareja. Cada página reúne la consigna, la imagen inicial, la herramienta principal, los pasos numerados, las capturas comentadas, el resultado y la comparación antes/después.</p><p>Las ediciones se realizaron en PhotoCraft 0.24.6 (alternativa a Photoshop aceptada por el docente) y las ejecutó Claude mediante MCP, con autorización del docente para el uso de IA. Todas las capturas son reales y corresponden a operaciones registradas; cada captura indica en su pie la operación realizada.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
           <odeComponentsOrder>1</odeComponentsOrder>
           <odeComponentsProperties>
             <odeComponentsProperty>
@@ -3959,326 +3959,10 @@
   </odePagStructures>
 </odeNavStructure>
 <odeNavStructure>
-  <odePageId>20261217190000IACMCP</odePageId>
-  <odeParentPageId></odeParentPageId>
-  <pageName>Integración de inteligencia artificial mediante Claude Code, MCP y PhotoCraft</pageName>
-  <odeNavStructureOrder>11</odeNavStructureOrder>
-  <odeNavStructureProperties>
-    <odeNavStructureProperty>
-      <key>titlePage</key>
-      <value>Integración de inteligencia artificial mediante Claude Code, MCP y PhotoCraft</value>
-    </odeNavStructureProperty>
-    <odeNavStructureProperty>
-      <key>visibility</key>
-      <value>true</value>
-    </odeNavStructureProperty>
-    <odeNavStructureProperty>
-      <key>highlight</key>
-      <value>false</value>
-    </odeNavStructureProperty>
-    <odeNavStructureProperty>
-      <key>hidePageTitle</key>
-      <value>false</value>
-    </odeNavStructureProperty>
-    <odeNavStructureProperty>
-      <key>editableInPage</key>
-      <value>false</value>
-    </odeNavStructureProperty>
-    <odeNavStructureProperty>
-      <key>titlePage</key>
-      <value>Integración de inteligencia artificial mediante Claude Code, MCP y PhotoCraft</value>
-    </odeNavStructureProperty>
-    <odeNavStructureProperty>
-      <key>titleNode</key>
-      <value>Integración de inteligencia artificial mediante Claude Code, MCP y PhotoCraft</value>
-    </odeNavStructureProperty>
-    <odeNavStructureProperty>
-      <key>titleHtml</key>
-      <value></value>
-    </odeNavStructureProperty>
-    <odeNavStructureProperty>
-      <key>description</key>
-      <value></value>
-    </odeNavStructureProperty>
-  </odeNavStructureProperties>
-  <odePagStructures>
-    <odePagStructure>
-      <odePageId>20261217190000IACMCP</odePageId>
-      <odeBlockId>20261217190000IAB001</odeBlockId>
-      <blockName>Qué se hizo y con qué herramientas</blockName>
-      <iconName></iconName>
-      <odePagStructureOrder>1</odePagStructureOrder>
-      <odePagStructureProperties>
-        <odePagStructureProperty>
-          <key>visibility</key>
-          <value>true</value>
-        </odePagStructureProperty>
-        <odePagStructureProperty>
-          <key>teacherOnly</key>
-          <value>false</value>
-        </odePagStructureProperty>
-        <odePagStructureProperty>
-          <key>allowToggle</key>
-          <value>true</value>
-        </odePagStructureProperty>
-        <odePagStructureProperty>
-          <key>minimized</key>
-          <value>false</value>
-        </odePagStructureProperty>
-        <odePagStructureProperty>
-          <key>cssClass</key>
-          <value></value>
-        </odePagStructureProperty>
-      </odePagStructureProperties>
-      <odeComponents>
-        <odeComponent>
-          <odePageId>20261217190000IACMCP</odePageId>
-          <odeBlockId>20261217190000IAB001</odeBlockId>
-          <odeIdeviceId>20261217190000IAI001</odeIdeviceId>
-          <odeIdeviceTypeName>text</odeIdeviceTypeName>
-          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent"><div class="exe-text-activity"><div><p>Con autorización del docente (Mgr. Víctor Zapaza), las operaciones de edición de las nueve actividades las ejecutó <strong>Claude</strong> (asistente de IA de Anthropic, usado a través de <strong>Claude Code</strong>), controlando <strong>PhotoCraft 0.24.6</strong> mediante el protocolo <strong>MCP</strong> (Model Context Protocol). Todo lo que hizo Claude está documentado como hecho por Claude.</p><ul><li><strong>Claude Code</strong>: agente que interpreta las consignas de cada página, decide los pasos y llama a las herramientas.</li><li><strong>Servidor MCP de PhotoCraft</strong> (<code>photocraft-cli mcp --bridge 127.0.0.1:7878</code>): traduce las peticiones del agente en comandos del programa (abrir documentos, seleccionar, rellenar, clonar, crear máscaras y capas de ajuste, guardar, exportar y capturar la pantalla).</li><li><strong>PhotoCraft</strong>: editor compatible con PSD en el que se hicieron realmente todas las ediciones, con la ventana abierta y visible.</li></ul><p>La pareja (Leonel Yanza y Jonathan Alomoto) definió las tareas, revisó los resultados y redacta los comentarios de las capturas, las dificultades y las conclusiones.</p><p class="clearfix"></p></div></div></div></div>]]></htmlView>
-          <jsonProperties><![CDATA[{"ideviceId":"20261217190000IAI001","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Con autorización del docente (Mgr. Víctor Zapaza), las operaciones de edición de las nueve actividades las ejecutó <strong>Claude</strong> (asistente de IA de Anthropic, usado a través de <strong>Claude Code</strong>), controlando <strong>PhotoCraft 0.24.6</strong> mediante el protocolo <strong>MCP</strong> (Model Context Protocol). Todo lo que hizo Claude está documentado como hecho por Claude.</p><ul><li><strong>Claude Code</strong>: agente que interpreta las consignas de cada página, decide los pasos y llama a las herramientas.</li><li><strong>Servidor MCP de PhotoCraft</strong> (<code>photocraft-cli mcp --bridge 127.0.0.1:7878</code>): traduce las peticiones del agente en comandos del programa (abrir documentos, seleccionar, rellenar, clonar, crear máscaras y capas de ajuste, guardar, exportar y capturar la pantalla).</li><li><strong>PhotoCraft</strong>: editor compatible con PSD en el que se hicieron realmente todas las ediciones, con la ventana abierta y visible.</li></ul><p>La pareja (Leonel Yanza y Jonathan Alomoto) definió las tareas, revisó los resultados y redacta los comentarios de las capturas, las dificultades y las conclusiones.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
-          <odeComponentsOrder>1</odeComponentsOrder>
-          <odeComponentsProperties>
-            <odeComponentsProperty>
-              <key>visibility</key>
-              <value>true</value>
-            </odeComponentsProperty>
-            <odeComponentsProperty>
-              <key>teacherOnly</key>
-              <value>false</value>
-            </odeComponentsProperty>
-            <odeComponentsProperty>
-              <key>cssClass</key>
-              <value></value>
-            </odeComponentsProperty>
-          </odeComponentsProperties>
-        </odeComponent>
-      </odeComponents>
-    </odePagStructure>
-    <odePagStructure>
-      <odePageId>20261217190000IACMCP</odePageId>
-      <odeBlockId>20261217190000IAB002</odeBlockId>
-      <blockName>Cómo funciona la conexión</blockName>
-      <iconName></iconName>
-      <odePagStructureOrder>2</odePagStructureOrder>
-      <odePagStructureProperties>
-        <odePagStructureProperty>
-          <key>visibility</key>
-          <value>true</value>
-        </odePagStructureProperty>
-        <odePagStructureProperty>
-          <key>teacherOnly</key>
-          <value>false</value>
-        </odePagStructureProperty>
-        <odePagStructureProperty>
-          <key>allowToggle</key>
-          <value>true</value>
-        </odePagStructureProperty>
-        <odePagStructureProperty>
-          <key>minimized</key>
-          <value>false</value>
-        </odePagStructureProperty>
-        <odePagStructureProperty>
-          <key>cssClass</key>
-          <value></value>
-        </odePagStructureProperty>
-      </odePagStructureProperties>
-      <odeComponents>
-        <odeComponent>
-          <odePageId>20261217190000IACMCP</odePageId>
-          <odeBlockId>20261217190000IAB002</odeBlockId>
-          <odeIdeviceId>20261217190000IAI002</odeIdeviceId>
-          <odeIdeviceTypeName>text</odeIdeviceTypeName>
-          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent"><div class="exe-text-activity"><div><ol><li>En PhotoCraft se activó la conexión de agentes (puerto 7878, con un token de control guardado en el equipo).</li><li>El servidor MCP se registró en el proyecto (archivo <code>.mcp.json</code>) y se comprobó con una prueba de conexión: crear un documento, inspeccionarlo, añadir una capa, cambiar una propiedad, capturar la pantalla, guardar y volver a abrir (Fase 2).</li><li>Los PSD de partida se copiaron a la carpeta de archivos de agentes de PhotoCraft (la única con permiso de lectura y escritura) y se abrieron con rutas relativas.</li><li>Cada operación se lanzó como un comando del programa (por ejemplo <code>edit.contentAwareFill</code>, <code>paint.cloneStamp</code>, <code>layer.layerMask.revealSelection</code>, <code>layer.newAdjustmentLayer.curves</code>), casi siempre en lotes que se detienen ante el primer error.</li><li>Tras cada paso, Claude tomó una captura real de la ventana (<code>ui_screenshot</code>), la revisó y corrigió cuando el resultado no era bueno.</li><li>Al terminar: guardado del PSD con capas, exportación JPG, lienzo antes/después (original a la izquierda, resultado a la derecha, mismo tamaño) y copia de los archivos a <code>01_PSD</code> y <code>02_resultados</code>.</li></ol><p class="clearfix"></p></div></div></div></div>]]></htmlView>
-          <jsonProperties><![CDATA[{"ideviceId":"20261217190000IAI002","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol><li>En PhotoCraft se activó la conexión de agentes (puerto 7878, con un token de control guardado en el equipo).</li><li>El servidor MCP se registró en el proyecto (archivo <code>.mcp.json</code>) y se comprobó con una prueba de conexión: crear un documento, inspeccionarlo, añadir una capa, cambiar una propiedad, capturar la pantalla, guardar y volver a abrir (Fase 2).</li><li>Los PSD de partida se copiaron a la carpeta de archivos de agentes de PhotoCraft (la única con permiso de lectura y escritura) y se abrieron con rutas relativas.</li><li>Cada operación se lanzó como un comando del programa (por ejemplo <code>edit.contentAwareFill</code>, <code>paint.cloneStamp</code>, <code>layer.layerMask.revealSelection</code>, <code>layer.newAdjustmentLayer.curves</code>), casi siempre en lotes que se detienen ante el primer error.</li><li>Tras cada paso, Claude tomó una captura real de la ventana (<code>ui_screenshot</code>), la revisó y corrigió cuando el resultado no era bueno.</li><li>Al terminar: guardado del PSD con capas, exportación JPG, lienzo antes/después (original a la izquierda, resultado a la derecha, mismo tamaño) y copia de los archivos a <code>01_PSD</code> y <code>02_resultados</code>.</li></ol>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
-          <odeComponentsOrder>1</odeComponentsOrder>
-          <odeComponentsProperties>
-            <odeComponentsProperty>
-              <key>visibility</key>
-              <value>true</value>
-            </odeComponentsProperty>
-            <odeComponentsProperty>
-              <key>teacherOnly</key>
-              <value>false</value>
-            </odeComponentsProperty>
-            <odeComponentsProperty>
-              <key>cssClass</key>
-              <value></value>
-            </odeComponentsProperty>
-          </odeComponentsProperties>
-        </odeComponent>
-      </odeComponents>
-    </odePagStructure>
-    <odePagStructure>
-      <odePageId>20261217190000IACMCP</odePageId>
-      <odeBlockId>20261217190000IAB003</odeBlockId>
-      <blockName>Operaciones principales por actividad</blockName>
-      <iconName></iconName>
-      <odePagStructureOrder>3</odePagStructureOrder>
-      <odePagStructureProperties>
-        <odePagStructureProperty>
-          <key>visibility</key>
-          <value>true</value>
-        </odePagStructureProperty>
-        <odePagStructureProperty>
-          <key>teacherOnly</key>
-          <value>false</value>
-        </odePagStructureProperty>
-        <odePagStructureProperty>
-          <key>allowToggle</key>
-          <value>true</value>
-        </odePagStructureProperty>
-        <odePagStructureProperty>
-          <key>minimized</key>
-          <value>false</value>
-        </odePagStructureProperty>
-        <odePagStructureProperty>
-          <key>cssClass</key>
-          <value></value>
-        </odePagStructureProperty>
-      </odePagStructureProperties>
-      <odeComponents>
-        <odeComponent>
-          <odePageId>20261217190000IACMCP</odePageId>
-          <odeBlockId>20261217190000IAB003</odeBlockId>
-          <odeIdeviceId>20261217190000IAI003</odeIdeviceId>
-          <odeIdeviceTypeName>text</odeIdeviceTypeName>
-          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent"><div class="exe-text-activity"><div><table class="exe-table"><thead><tr><th>Actividad</th><th>Operaciones realizadas por Claude en PhotoCraft</th></tr></thead><tbody><tr><td>1 · Rebaño</td><td>Duplicar capa, Selección de objetos de la oveja con su sombra, Relleno según el contenido, Tampón de clonar en capa aparte.</td></tr><tr><td>2 · Peces y coral</td><td>Selecciones, Relleno según el contenido y clonación para eliminar y recolocar elementos.</td></tr><tr><td>3 · Peces payaso</td><td>Duplicado y transformación de peces, máscaras de capa.</td></tr><tr><td>4 · Globos</td><td>Relleno según el contenido para eliminar un globo; Mover según el contenido (repetido con un lazo más amplio porque el primero dejó halo); duplicado de globo.</td></tr><tr><td>5 · Jirafas</td><td>Eliminación con relleno de muestreo personalizado, clonación del pastizal, máscara y duplicados escalados (105 % y 45 %) para dar profundidad.</td></tr><tr><td>6 · Grulla</td><td>Selección de objetos, Pegar en el mismo sitio, volteo y escala al 75 %, máscara para que el ave quede detrás de las hojas.</td></tr><tr><td>7 · Ciudad del Cabo</td><td>Retiro de la persona (relleno según el contenido con muestreo personalizado y Tampón suave), recorte de los dos integrantes con máscaras, escala según la línea del horizonte, Curvas y Equilibrio de color con máscara de recorte, sombras en modo Multiplicar.</td></tr><tr><td>8 · Retrato de práctica</td><td>Pincel corrector puntual en manchas (conservando el lunar), Pincel corrector en las líneas de la frente, capa al 70 % de opacidad.</td></tr><tr><td>9 · Retratos propios</td><td>Corrección puntual de marcas temporales, reducción de brillos con Pincel corrector en modo Oscurecer al 25–30 %, Curvas en S suave dentro del grupo de cada estudiante.</td></tr></tbody></table><p>El detalle de cada paso (fecha, operación, resultado y archivo) está en <code>05_Evidencias/&lt;actividad&gt;/registro.txt</code>, y cada captura <code>EV_…png</code> corresponde a una operación realmente ejecutada.</p><p class="clearfix"></p></div></div></div></div>]]></htmlView>
-          <jsonProperties><![CDATA[{"ideviceId":"20261217190000IAI003","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table class=\"exe-table\"><thead><tr><th>Actividad</th><th>Operaciones realizadas por Claude en PhotoCraft</th></tr></thead><tbody><tr><td>1 · Rebaño</td><td>Duplicar capa, Selección de objetos de la oveja con su sombra, Relleno según el contenido, Tampón de clonar en capa aparte.</td></tr><tr><td>2 · Peces y coral</td><td>Selecciones, Relleno según el contenido y clonación para eliminar y recolocar elementos.</td></tr><tr><td>3 · Peces payaso</td><td>Duplicado y transformación de peces, máscaras de capa.</td></tr><tr><td>4 · Globos</td><td>Relleno según el contenido para eliminar un globo; Mover según el contenido (repetido con un lazo más amplio porque el primero dejó halo); duplicado de globo.</td></tr><tr><td>5 · Jirafas</td><td>Eliminación con relleno de muestreo personalizado, clonación del pastizal, máscara y duplicados escalados (105 % y 45 %) para dar profundidad.</td></tr><tr><td>6 · Grulla</td><td>Selección de objetos, Pegar en el mismo sitio, volteo y escala al 75 %, máscara para que el ave quede detrás de las hojas.</td></tr><tr><td>7 · Ciudad del Cabo</td><td>Retiro de la persona (relleno según el contenido con muestreo personalizado y Tampón suave), recorte de los dos integrantes con máscaras, escala según la línea del horizonte, Curvas y Equilibrio de color con máscara de recorte, sombras en modo Multiplicar.</td></tr><tr><td>8 · Retrato de práctica</td><td>Pincel corrector puntual en manchas (conservando el lunar), Pincel corrector en las líneas de la frente, capa al 70 % de opacidad.</td></tr><tr><td>9 · Retratos propios</td><td>Corrección puntual de marcas temporales, reducción de brillos con Pincel corrector en modo Oscurecer al 25–30 %, Curvas en S suave dentro del grupo de cada estudiante.</td></tr></tbody></table><p>El detalle de cada paso (fecha, operación, resultado y archivo) está en <code>05_Evidencias/&lt;actividad&gt;/registro.txt</code>, y cada captura <code>EV_…png</code> corresponde a una operación realmente ejecutada.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
-          <odeComponentsOrder>1</odeComponentsOrder>
-          <odeComponentsProperties>
-            <odeComponentsProperty>
-              <key>visibility</key>
-              <value>true</value>
-            </odeComponentsProperty>
-            <odeComponentsProperty>
-              <key>teacherOnly</key>
-              <value>false</value>
-            </odeComponentsProperty>
-            <odeComponentsProperty>
-              <key>cssClass</key>
-              <value></value>
-            </odeComponentsProperty>
-          </odeComponentsProperties>
-        </odeComponent>
-      </odeComponents>
-    </odePagStructure>
-    <odePagStructure>
-      <odePageId>20261217190000IACMCP</odePageId>
-      <odeBlockId>20261217190000IAB004</odeBlockId>
-      <blockName>Limitaciones encontradas y cómo se resolvieron</blockName>
-      <iconName></iconName>
-      <odePagStructureOrder>4</odePagStructureOrder>
-      <odePagStructureProperties>
-        <odePagStructureProperty>
-          <key>visibility</key>
-          <value>true</value>
-        </odePagStructureProperty>
-        <odePagStructureProperty>
-          <key>teacherOnly</key>
-          <value>false</value>
-        </odePagStructureProperty>
-        <odePagStructureProperty>
-          <key>allowToggle</key>
-          <value>true</value>
-        </odePagStructureProperty>
-        <odePagStructureProperty>
-          <key>minimized</key>
-          <value>false</value>
-        </odePagStructureProperty>
-        <odePagStructureProperty>
-          <key>cssClass</key>
-          <value></value>
-        </odePagStructureProperty>
-      </odePagStructureProperties>
-      <odeComponents>
-        <odeComponent>
-          <odePageId>20261217190000IACMCP</odePageId>
-          <odeBlockId>20261217190000IAB004</odeBlockId>
-          <odeIdeviceId>20261217190000IAI004</odeIdeviceId>
-          <odeIdeviceTypeName>text</odeIdeviceTypeName>
-          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent"><div class="exe-text-activity"><div><ul><li><strong>Clics simulados en pantalla no fiables</strong>: el panel Capas no los registraba, así que todo se hizo por comandos MCP.</li><li><strong>Modo puente (bridge)</strong>: no permite cerrar documentos ni elegir la calidad JPG al exportar, y no cambia el desplegable «Muestra» del Tampón ni activa algunas herramientas en la barra; se usaron los parámetros equivalentes de cada comando y se dejó constancia en los registros.</li><li><strong>Rellenar según el contenido automático</strong> a veces trajo trozos de otras zonas (montaña en el torso, en Ciudad del Cabo); se deshizo y se repitió con muestreo personalizado.</li><li><strong>Seleccionar sujeto</strong> tomó la pared completa en las fotos de los integrantes; se cambió por Selección de objetos, Selección rápida y lazo trazado a mano, con retoque de la máscara.</li><li><strong>Coordenadas</strong>: al convertir posiciones de la pantalla al documento hubo un desfase de 8 px que dejó restos de pared; se detectó al revisar la máscara en gris y se corrigió.</li><li>Los intentos fallidos también se registraron (algunos con captura marcada con «x»), para que el proceso sea verificable.</li></ul><p class="clearfix"></p></div></div></div></div>]]></htmlView>
-          <jsonProperties><![CDATA[{"ideviceId":"20261217190000IAI004","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul><li><strong>Clics simulados en pantalla no fiables</strong>: el panel Capas no los registraba, así que todo se hizo por comandos MCP.</li><li><strong>Modo puente (bridge)</strong>: no permite cerrar documentos ni elegir la calidad JPG al exportar, y no cambia el desplegable «Muestra» del Tampón ni activa algunas herramientas en la barra; se usaron los parámetros equivalentes de cada comando y se dejó constancia en los registros.</li><li><strong>Rellenar según el contenido automático</strong> a veces trajo trozos de otras zonas (montaña en el torso, en Ciudad del Cabo); se deshizo y se repitió con muestreo personalizado.</li><li><strong>Seleccionar sujeto</strong> tomó la pared completa en las fotos de los integrantes; se cambió por Selección de objetos, Selección rápida y lazo trazado a mano, con retoque de la máscara.</li><li><strong>Coordenadas</strong>: al convertir posiciones de la pantalla al documento hubo un desfase de 8 px que dejó restos de pared; se detectó al revisar la máscara en gris y se corrigió.</li><li>Los intentos fallidos también se registraron (algunos con captura marcada con «x»), para que el proceso sea verificable.</li></ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
-          <odeComponentsOrder>1</odeComponentsOrder>
-          <odeComponentsProperties>
-            <odeComponentsProperty>
-              <key>visibility</key>
-              <value>true</value>
-            </odeComponentsProperty>
-            <odeComponentsProperty>
-              <key>teacherOnly</key>
-              <value>false</value>
-            </odeComponentsProperty>
-            <odeComponentsProperty>
-              <key>cssClass</key>
-              <value></value>
-            </odeComponentsProperty>
-          </odeComponentsProperties>
-        </odeComponent>
-      </odeComponents>
-    </odePagStructure>
-    <odePagStructure>
-      <odePageId>20261217190000IACMCP</odePageId>
-      <odeBlockId>20261217190000IAB005</odeBlockId>
-      <blockName>Uso responsable de la IA</blockName>
-      <iconName></iconName>
-      <odePagStructureOrder>5</odePagStructureOrder>
-      <odePagStructureProperties>
-        <odePagStructureProperty>
-          <key>visibility</key>
-          <value>true</value>
-        </odePagStructureProperty>
-        <odePagStructureProperty>
-          <key>teacherOnly</key>
-          <value>false</value>
-        </odePagStructureProperty>
-        <odePagStructureProperty>
-          <key>allowToggle</key>
-          <value>true</value>
-        </odePagStructureProperty>
-        <odePagStructureProperty>
-          <key>minimized</key>
-          <value>false</value>
-        </odePagStructureProperty>
-        <odePagStructureProperty>
-          <key>cssClass</key>
-          <value></value>
-        </odePagStructureProperty>
-      </odePagStructureProperties>
-      <odeComponents>
-        <odeComponent>
-          <odePageId>20261217190000IACMCP</odePageId>
-          <odeBlockId>20261217190000IAB005</odeBlockId>
-          <odeIdeviceId>20261217190000IAI005</odeIdeviceId>
-          <odeIdeviceTypeName>text</odeIdeviceTypeName>
-          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent"><div class="exe-text-activity"><div><ul><li>El uso de IA fue <strong>autorizado por el docente</strong> y se declara en este apartado y en cada registro.</li><li><strong>Ninguna captura es fabricada</strong>: todas salen de la ventana real de PhotoCraft después de ejecutar la operación.</li><li>Los <strong>originales no se modificaron</strong> (<code>00_originales</code>), las capas ORIGINAL siguen bloqueadas y cada PSD de partida tiene una copia de respaldo.</li><li><strong>Privacidad</strong>: los retratos originales y los PSD no se publican; en el sitio solo van las comparaciones que ambos integrantes autoricen.</li><li>La IA ejecutó las operaciones; el <strong>criterio final</strong> (aceptar o rehacer un resultado, los comentarios y las conclusiones) corresponde a la pareja.</li></ul><p class="clearfix"></p></div></div></div></div>]]></htmlView>
-          <jsonProperties><![CDATA[{"ideviceId":"20261217190000IAI005","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul><li>El uso de IA fue <strong>autorizado por el docente</strong> y se declara en este apartado y en cada registro.</li><li><strong>Ninguna captura es fabricada</strong>: todas salen de la ventana real de PhotoCraft después de ejecutar la operación.</li><li>Los <strong>originales no se modificaron</strong> (<code>00_originales</code>), las capas ORIGINAL siguen bloqueadas y cada PSD de partida tiene una copia de respaldo.</li><li><strong>Privacidad</strong>: los retratos originales y los PSD no se publican; en el sitio solo van las comparaciones que ambos integrantes autoricen.</li><li>La IA ejecutó las operaciones; el <strong>criterio final</strong> (aceptar o rehacer un resultado, los comentarios y las conclusiones) corresponde a la pareja.</li></ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
-          <odeComponentsOrder>1</odeComponentsOrder>
-          <odeComponentsProperties>
-            <odeComponentsProperty>
-              <key>visibility</key>
-              <value>true</value>
-            </odeComponentsProperty>
-            <odeComponentsProperty>
-              <key>teacherOnly</key>
-              <value>false</value>
-            </odeComponentsProperty>
-            <odeComponentsProperty>
-              <key>cssClass</key>
-              <value></value>
-            </odeComponentsProperty>
-          </odeComponentsProperties>
-        </odeComponent>
-      </odeComponents>
-    </odePagStructure>
-  </odePagStructures>
-</odeNavStructure>
-<odeNavStructure>
   <odePageId>20261217164500DL4REG</odePageId>
   <odeParentPageId></odeParentPageId>
   <pageName>Conclusiones</pageName>
-  <odeNavStructureOrder>12</odeNavStructureOrder>
+  <odeNavStructureOrder>11</odeNavStructureOrder>
   <odeNavStructureProperties>
     <odeNavStructureProperty>
       <key>titlePage</key>
@@ -4406,8 +4090,8 @@
           <odeBlockId>20261217164500ZS4AX2</odeBlockId>
           <odeIdeviceId>20261217164500E64SKG</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
-          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent"><div class="exe-text-activity"><div><p>Actualizar esta lista al terminar: <strong>9 de 9</strong> actividades con evidencias (ediciones ejecutadas por Claude mediante MCP en PhotoCraft; ver «Integración de inteligencia artificial»).</p><p class="clearfix"></p></div></div></div></div>]]></htmlView>
-          <jsonProperties><![CDATA[{"ideviceId":"20261217164500E64SKG","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Actualizar esta lista al terminar: <strong>9 de 9</strong> actividades con evidencias (ediciones ejecutadas por Claude mediante MCP en PhotoCraft; ver «Integración de inteligencia artificial»).</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent"><div class="exe-text-activity"><div><p><strong>9 de 9</strong> actividades con evidencias (ediciones ejecutadas por Claude mediante MCP en PhotoCraft).</p><p class="clearfix"></p></div></div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217164500E64SKG","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>9 de 9</strong> actividades con evidencias (ediciones ejecutadas por Claude mediante MCP en PhotoCraft).</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
           <odeComponentsOrder>1</odeComponentsOrder>
           <odeComponentsProperties>
             <odeComponentsProperty>
@@ -4432,7 +4116,7 @@
   <odePageId>2026121716450092MEBA</odePageId>
   <odeParentPageId></odeParentPageId>
   <pageName>Matriz de evaluación</pageName>
-  <odeNavStructureOrder>13</odeNavStructureOrder>
+  <odeNavStructureOrder>12</odeNavStructureOrder>
   <odeNavStructureProperties>
     <odeNavStructureProperty>
       <key>titlePage</key>
